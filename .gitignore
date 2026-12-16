@@ -1,0 +1,18 @@
+# secrets and local settings
+.env
+.env.*
+!frontend/.env.example
+# Python
+__pycache__/
+*.pyc
+*.bak
+media/
+staticfiles/
+# Node
+node_modules/
+dist/
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

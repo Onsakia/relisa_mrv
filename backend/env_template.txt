@@ -1,0 +1,27 @@
+# Local Windows settings. Copy to backend\.env (the setup script does this) and edit.
+DJANGO_SECRET_KEY=django-insecure-ub476txy6ot+dl(6sf1alx1z#h&_d_irem96ci_kdo8w9ag*@u
+DJANGO_DEBUG=1
+DJANGO_ALLOWED_HOSTS=localhost,127.0.0.1
+DJANGO_CSRF_TRUSTED=http://localhost:5173
+CORS_ALLOWED_ORIGINS=http://localhost:5173
+
+# Local PostgreSQL with PostGIS (installed with Stack Builder). The user needs rights to CREATE EXTENSION postgis,
+# or run once as postgres:  CREATE EXTENSION postgis;  in the relisa database.
+POSTGRES_DB=relisamrv
+POSTGRES_USER=postgres
+POSTGRES_PASSWORD=change-me
+POSTGRES_HOST=localhost
+POSTGRES_PORT=5433
+
+PII_HASH_SALT=change-me-too
+
+# GDAL and GEOS are found automatically in C:\OSGeo4W\bin. If OSGeo4W is elsewhere, set OSGEO4W_ROOT;
+# or point straight at the DLL files (full file paths, not folders), for example:
+# OSGEO4W_ROOT=D:\OSGeo4W
+#GDAL_LIBRARY_PATH=C:\OSGeo4W\bin\gdal310.dll
+#GEOS_LIBRARY_PATH=C:\OSGeo4W\bin\geos_c.dll
+
+GDAL_LIBRARY_PATH = r'C:\OSGeo4W\bin\gdal310'
+GEOS_LIBRARY_PATH = r'C:\OSGeo4W\bin\geos_c'
+
+RELISA_COLLECT_TOKEN=
